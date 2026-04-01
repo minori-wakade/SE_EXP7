@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+    <div class="card">
+      <h1>💳 Subscription Manager</h1>
+
+      <div class="input-group">
+        <input type="text" id="name" placeholder="e.g. Netflix">
+        <input type="number" id="price" placeholder="Monthly ₹">
+      </div>
+
+      <button class="btn primary" onclick="addSubscription()">+ Add Subscription</button>
+
+      <ul id="list" class="list"></ul>
+
+      <div class="total">
+        <span>Total Monthly</span>
+        <strong>₹<span id="total">0</span></strong>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
