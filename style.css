@@ -35,17 +35,12 @@ h1 {
   gap: 10px;
   margin-bottom: 15px;
 }
+
 input {
   flex: 1;
   padding: 10px;
   border-radius: 10px;
   border: 1px solid #ddd;
-  transition: 0.2s;
-}
-input:focus {
-  outline: none;
-  border-color: #667eea;
-  box-shadow: 0 0 5px rgba(102,126,234,0.5);
 }
 
 .btn {
@@ -55,17 +50,11 @@ input:focus {
   border-radius: 12px;
   cursor: pointer;
   font-weight: bold;
-  transition: all 0.2s ease;
 }
 
 .btn.primary {
   background: linear-gradient(135deg, #667eea, #764ba2);
   color: white;
-}
-
-.btn.primary:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
 }
 
 .list {
@@ -83,24 +72,24 @@ input:focus {
   align-items: center;
 }
 
-.delete-btn {
-  background: #ff4d4d;
-  color: white;
+.actions button {
+  margin-left: 5px;
   border: none;
-  padding: 5px 10px;
-  border-radius: 8px;
+  padding: 5px 8px;
+  border-radius: 6px;
   cursor: pointer;
-  transition: 0.2s;
 }
 
-.delete-btn:hover {
-  background: #e60000;
-}
+.edit-btn { background: blue; }
+.delete-btn { background: #ff4d4d; color: white; }
 
 .total {
   display: flex;
   justify-content: space-between;
-  margin-top: 20px;
-  font-size: 18px;
+  margin-top: 15px;
+  font-size: 16px;
 }
 
+.yearly {
+  font-weight: bold;
+}
