@@ -28,7 +28,7 @@ function render() {
     const li = document.createElement('li');
     li.innerHTML = `
       <span>${sub.name} - ₹${sub.price}</span>
-      <button class="delete-btn" onclick="removeSubscription(${index})">✕</button>
+      <button class="delete-btn" onclick="removeSubscription(${index})">DELETE</button>
     `;
 
     list.appendChild(li);
